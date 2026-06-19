@@ -1,0 +1,15 @@
+name: SoulReaperKatana
+version: ${version}
+main: com.modforge.soulreaper.SoulReaperKatanaPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable katana with soul dash and lifesteal finisher effects.
+commands:
+  soulreaper:
+    description: Gives the player Soul Reaper Katana.
+    usage: /soulreaper
+    permission: soulreaper.give
+permissions:
+  soulreaper.give:
+    description: Allows giving Soul Reaper Katana.
+    default: op
